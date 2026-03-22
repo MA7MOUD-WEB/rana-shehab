@@ -18,8 +18,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nexus — Social",
-  description: "A modern social media app",
+  title: "Rana Shehab",
+  description: "Rana Shehab — Social Platform",
 };
 
 export default function RootLayout({

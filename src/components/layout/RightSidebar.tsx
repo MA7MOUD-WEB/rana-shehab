@@ -88,7 +88,7 @@ export default function RightSidebar() {
             {item}
           </button>
         ))}
-        <span>© 2026 Nexus</span>
+        <span>© 2026 Rana Shehab</span>
       </div>
     </aside>
   );
